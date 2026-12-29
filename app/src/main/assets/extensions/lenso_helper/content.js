@@ -1,0 +1,1 @@
+(()=>{const s=document.createElement("style");s.id="parrotshell-lenso-style";s.textContent="[class*='blur'],[style*='blur']{filter:none!important;}";document.documentElement.appendChild(s);})();

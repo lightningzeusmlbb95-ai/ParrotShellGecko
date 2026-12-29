@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#101923" android:orientation="vertical" android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/btnInspectPick" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="Inspect" android:textSize="12sp" />
+        <Button android:id="@+id/btnReadSource" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:layout_marginStart="6dp" android:text="Source" android:textSize="12sp" />
+        <Button android:id="@+id/btnPixisetScrape" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:layout_marginStart="6dp" android:text="Pixiset" android:textSize="12sp" />
+    </LinearLayout>
+    <EditText android:id="@+id/etHtmlBuffer" android:layout_width="match_parent" android:layout_height="160dp" android:layout_marginTop="8dp" android:background="#0B1117" android:fontFamily="monospace" android:gravity="top|start" android:hint="outerHTML / patch / SmugMug URL..." android:padding="8dp" android:textColor="#E2F1F8" android:textColorHint="#536B7D" android:textSize="11sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+        <Button android:id="@+id/btnInjectHtml" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="Inject HTML" android:textSize="12sp" />
+        <Button android:id="@+id/btnSmugMug" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:layout_marginStart="6dp" android:text="SmugMug Key" android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>
