@@ -4,7 +4,7 @@ plugins {
 }
 android {
     namespace = "com.parrotshell.gecko"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.parrotshell.gecko"
         minSdk = 26
